@@ -1,6 +1,7 @@
 {
   "name": "snowflake-cat-film",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "puppeteer-core": "26.3.0",
