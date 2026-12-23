@@ -1,6 +1,8 @@
 # The snowflake and the cat
 
-![A ginger cat with its paw on a frosted window](cat.jpg)
+[![A ginger cat with its paw on a frosted window](cat.jpg)](https://x.com/NeuN0mad/status/2135874232751944168)
+
+**[Watch the film on X](https://x.com/NeuN0mad/status/2135874232751944168)** (sound on)
 
 An 18-second Christmas film made of code. No Blender, no AI video, no downloaded models, textures or audio.
 Built with three.js. Written by Claude Opus 5.6 in Claude Code. Music: the "Shchedryk" motif by Mykola Leontovych, synthesized in `audio.mjs`.
