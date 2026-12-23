@@ -1,0 +1,9 @@
+{
+  "name": "snowflake-cat-film",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "26.3.0",
+    "three": "0.188.0"
+  }
+}

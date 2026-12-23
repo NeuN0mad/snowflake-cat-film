@@ -1,0 +1,7 @@
+node_modules/
+prof*/
+fr/
+*.png
+*.wav
+*.mp4
+.DS_Store
